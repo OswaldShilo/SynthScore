@@ -1,0 +1,10 @@
+fastapi>=0.95.0
+uvicorn[standard]>=0.22.0
+opencv-python
+numpy
+Pillow
+
+# Optional (for full evaluation integration):
+# google-genai
+# pytesseract
+# pydantic
